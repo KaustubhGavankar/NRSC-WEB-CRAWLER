@@ -1,0 +1,65 @@
+2026-02-11 14:48:12,640 - INFO - Database initialized
+2026-02-11 14:48:12,644 - INFO - Loaded progress: 50 visited, 3946 to visit
+2026-02-11 14:48:12,644 - INFO - Crawler initialized. Database: nrsc_full_crawl.db
+2026-02-11 14:48:35,196 - INFO - Starting crawl. Max pages: 20
+2026-02-11 14:48:35,197 - INFO - [1] Crawling: https://www.nrsc.gov.in/nrscnew/Training_TC_Overview.php
+2026-02-11 14:48:36,099 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Training_TC_Overview.php
+2026-02-11 14:48:36,119 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Training_TC_Overview.php (Type: data, Items: 2)
+2026-02-11 14:48:38,133 - INFO - [2] Crawling: https://www.nrsc.gov.in/nrscnew/OutReach_Overview.php
+2026-02-11 14:48:38,853 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/OutReach_Overview.php
+2026-02-11 14:48:38,868 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/OutReach_Overview.php (Type: data, Items: 3)
+2026-02-11 14:48:40,880 - INFO - [3] Crawling: https://www.nrsc.gov.in/nrscnew/Training_Student_Eligibility.php
+2026-02-11 14:48:41,576 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Training_Student_Eligibility.php
+2026-02-11 14:48:41,590 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Training_Student_Eligibility.php (Type: data, Items: 2)
+2026-02-11 14:48:43,603 - INFO - [4] Crawling: https://www.nrsc.gov.in/nrscnew/Respond_Projects.php
+2026-02-11 14:48:44,290 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Respond_Projects.php
+2026-02-11 14:48:44,304 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Respond_Projects.php (Type: project, Items: 3)
+2026-02-11 14:48:46,316 - INFO - [5] Crawling: https://www.nrsc.gov.in/nrscnew/UNCSSTEAP_Overview.php
+2026-02-11 14:48:46,958 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/UNCSSTEAP_Overview.php
+2026-02-11 14:48:46,971 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/UNCSSTEAP_Overview.php (Type: data, Items: 2)
+2026-02-11 14:48:48,989 - INFO - [6] Crawling: https://uim26.nrsc.gov.in
+2026-02-11 14:48:50,670 - INFO - Saved page: https://uim26.nrsc.gov.in (Type: data, Items: 4)
+2026-02-11 14:48:52,676 - INFO - [7] Crawling: https://www.nrsc.gov.in/nrscnew/Slider_Dharali_Cloudburst_c3/slider_Dharali_optical.html
+2026-02-11 14:48:53,284 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Slider_Dharali_Cloudburst_c3/slider_Dharali_optical.html
+2026-02-11 14:48:53,295 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Slider_Dharali_Cloudburst_c3/slider_Dharali_optical.html (Type: data, Items: 1)
+2026-02-11 14:48:55,299 - INFO - [8] Crawling: https://www.nrsc.gov.in/nrscnew/Swipe_Kumbhmela2025/slider_kumbh_mela.html
+2026-02-11 14:48:56,071 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Swipe_Kumbhmela2025/slider_kumbh_mela.html
+2026-02-11 14:48:56,081 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Swipe_Kumbhmela2025/slider_kumbh_mela.html (Type: data, Items: 1)
+2026-02-11 14:48:58,087 - INFO - [9] Crawling: https://bhoonidhi.nrsc.gov.in/NISAR
+2026-02-11 14:49:00,102 - INFO - Saved page: https://bhoonidhi.nrsc.gov.in/NISAR (Type: data, Items: 5)
+2026-02-11 14:49:02,108 - INFO - [10] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=169
+2026-02-11 14:49:02,865 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=169
+2026-02-11 14:49:02,881 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=169 (Type: recruitment, Items: 2)
+2026-02-11 14:49:04,927 - INFO - [11] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=160
+2026-02-11 14:49:06,021 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=160
+2026-02-11 14:49:06,037 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=160 (Type: recruitment, Items: 2)
+2026-02-11 14:49:08,050 - INFO - [12] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=158
+2026-02-11 14:49:08,867 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=158
+2026-02-11 14:49:08,883 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=158 (Type: recruitment, Items: 2)
+2026-02-11 14:49:10,900 - INFO - [13] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=159
+2026-02-11 14:49:11,657 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=159
+2026-02-11 14:49:11,671 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=159 (Type: recruitment, Items: 2)
+2026-02-11 14:49:13,686 - INFO - [14] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=151,152,153,154,155,156,157
+2026-02-11 14:49:14,330 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=151,152,153,154,155,156,157
+2026-02-11 14:49:14,348 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=151,152,153,154,155,156,157 (Type: recruitment, Items: 2)
+2026-02-11 14:49:16,366 - INFO - [15] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=149,150
+2026-02-11 14:49:17,128 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=149,150
+2026-02-11 14:49:17,146 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=149,150 (Type: recruitment, Items: 2)
+2026-02-11 14:49:19,164 - INFO - [16] Crawling: https://www.nrsc.gov.in/nrscnew/Career_ApplyOnline.php?highlight=21
+2026-02-11 14:49:19,888 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_ApplyOnline.php?highlight=21
+2026-02-11 14:49:19,902 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_ApplyOnline.php?highlight=21 (Type: recruitment, Items: 2)
+2026-02-11 14:49:21,914 - INFO - [17] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=146,147,148
+2026-02-11 14:49:22,632 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=146,147,148
+2026-02-11 14:49:22,649 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=146,147,148 (Type: recruitment, Items: 2)
+2026-02-11 14:49:24,663 - INFO - [18] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=144,143,142
+2026-02-11 14:49:25,319 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=144,143,142
+2026-02-11 14:49:25,336 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=144,143,142 (Type: recruitment, Items: 2)
+2026-02-11 14:49:27,351 - INFO - [19] Crawling: https://www.nrsc.gov.in/nrscnew/Advt_Active.php?highlight=142
+2026-02-11 14:49:28,070 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Advt_Active.php?highlight=142
+2026-02-11 14:49:28,087 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Advt_Active.php?highlight=142 (Type: recruitment, Items: 2)
+2026-02-11 14:49:30,106 - INFO - [20] Crawling: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=140
+2026-02-11 14:49:31,046 - WARNING - Page appears to be JS-heavy: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=140
+2026-02-11 14:49:31,063 - INFO - Saved page: https://www.nrsc.gov.in/nrscnew/Career_Result_Active.php?highlight=140 (Type: recruitment, Items: 2)
+2026-02-11 14:49:33,115 - INFO - Reached max pages limit: 20
+2026-02-11 14:49:33,117 - INFO - Crawl completed. Pages: 20, Failed: 0, Time: 57.92s
+2026-02-11 14:49:33,917 - INFO - Exported 196 records to C:\Users\dell\Desktop\nrsc parser\nrsc_crawl_results.csv
